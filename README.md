@@ -43,6 +43,6 @@
 
 ## 📫 ¿Tenés un proyecto?
 
-Escribinos y lo hacemos realidad. <!-- Aquí va el contacto -->
+Escribenos y lo hacemos realidad. <!-- Aquí va el contacto -->
 
 <p align="center"><b>EM Business Group</b> · Hecho en Bolivia 🇧🇴</p>
